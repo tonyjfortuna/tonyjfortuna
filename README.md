@@ -1,6 +1,6 @@
 # Tony Fortuna 👋
 
-Software engineering student at SNHU, halfway through a B.S. in Software Engineering with a 4.0 GPA. 🎓 Career changer coming from over a decade in operations leadership, now building toward a career writing software. 💻
+Computer Science student at SNHU, pursuing a B.S. in Computer Science with a Software Engineering concentration, 75 of 120 required credits applied (62%). 🎓 Career changer coming from over a decade in operations leadership, now building toward a career writing software. 💻
 
 ## 🚧 What I'm working on
 
