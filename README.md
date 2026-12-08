@@ -6,7 +6,9 @@ Software engineering student at SNHU, halfway through a B.S. in Software Enginee
 
 - 🚚 **RightRoute**, a route planning and dispatch tool for commercial service vehicles, built with commercial waste collection in mind. React, TypeScript, and Mapbox GL, with road snapping and route optimization. [Check it out](https://github.com/tonyjfortuna/rightRoute)
   
-- 🌲 **Common Ground**, a Farming Simulator 25 map mod with a survival start and a gated economy system. Written in Lua and XML. [Check it out](https://github.com/tonyjfortuna/commonGround)
+- 🌍 **Common Ground**, a survival-to-industry economy game set on a real, whole-Earth map. Start anywhere with nothing and build up from sticks, stones, and a campfire to factories and economies. C++ engine compiled to WebAssembly, with a web UI and WebGPU viewers. 🔒 Private repo, in development.
+  
+- 🌲 **Common Ground (FS25 Map Mod)**, a Farming Simulator 25 map mod with a survival start and a gated economy system. Written in Lua and XML. [Check it out](https://github.com/tonyjfortuna/commonGround-fs25)
   
 - 📚 Coursework and projects from my degree, covering statistics, game development, and applied programming. See [schoolProjects](https://github.com/tonyjfortuna/schoolProjects)
 
